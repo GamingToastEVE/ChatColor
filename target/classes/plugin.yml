@@ -1,0 +1,8 @@
+name: ChatColor
+version: '1.0-SNAPSHOT'
+main: org.ichbinalleinebittehelftmir.chatcolor.ChatColorMain
+api-version: '1.20'
+commands:
+  chatcolor:
+    usage: /<command>
+    description: Miau
