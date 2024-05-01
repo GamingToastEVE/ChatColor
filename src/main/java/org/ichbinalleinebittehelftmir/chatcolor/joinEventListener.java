@@ -16,7 +16,7 @@ public class joinEventListener implements Listener {
     }
 
     @EventHandler
-    public void onPlayerLeaveEvent(PlayerQuitEvent event){
+    public void onPlayerLeaveEvent(PlayerQuitEvent event) {
         this.saveStuff.saveColor(event.getPlayer());
     }
 }
