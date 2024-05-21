@@ -27,11 +27,11 @@ public class chatcolorGui implements Listener {
     }
 
     public void initializeItems() {
-        inv.setItem(0, createGuiItem(Material.ORANGE_CONCRETE, "ORANGE"));
-        inv.setItem(2, createGuiItem(Material.PURPLE_CONCRETE, "PURPLE"));
-        inv.setItem(4, createGuiItem(Material.LIGHT_BLUE_CONCRETE, "AQUA"));
-        inv.setItem(6, createGuiItem(Material.YELLOW_CONCRETE, "YELLOW"));
-        inv.setItem(8, createGuiItem(Material.PINK_CONCRETE, "PINK"));
+        inv.setItem(0, createGuiItem(Material.ORANGE_CONCRETE, ChatColor.GOLD + "ORANGE"));
+        inv.setItem(2, createGuiItem(Material.PURPLE_CONCRETE, ChatColor.DARK_PURPLE + "PURPLE"));
+        inv.setItem(4, createGuiItem(Material.LIGHT_BLUE_CONCRETE, ChatColor.AQUA + "AQUA"));
+        inv.setItem(6, createGuiItem(Material.YELLOW_CONCRETE, ChatColor.YELLOW + "YELLOW"));
+        inv.setItem(8, createGuiItem(Material.PINK_CONCRETE, ChatColor.LIGHT_PURPLE + "PINK"));
     }
 
     protected ItemStack createGuiItem(final Material material, final String name, final String... lore) {
