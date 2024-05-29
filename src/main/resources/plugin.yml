@@ -1,8 +1,20 @@
 name: ChatColor
-version: '${project.version}'
+version: '1.0.1'
 main: org.ichbinalleinebittehelftmir.chatcolor.ChatColorMain
 api-version: '1.20'
+author: GamingToasti
 commands:
   chatcolor:
+    aliases: chatcolor
     usage: /<command>
-    description: Miau
+    permission: chatcolor.chatcolor
+    permission-message: You do not have the permission to perform this command!
+permissions:
+  chatcolor.chatcolor:
+    description: Allows player to change the chatcolor
+    default: op
+  chatcolor.*:
+    description: Allows all things
+    default: op
+    children:
+      chatcolor.chatcolor: true

@@ -61,27 +61,29 @@ public class chatcolorGui implements Listener {
 
         final ItemStack clickedItem = e.getCurrentItem();
 
+        System.out.println(clickedItem.getItemMeta().getDisplayName());
+
         String name = null;
         String color = null;
 
         switch (clickedItem.getItemMeta().getDisplayName()) {
-            case "ORANGE":
+            case "§6ORANGE":
                 name = "ORANGE";
                 color = "GOLD";
                 break;
-            case "PURPLE":
+            case "§5PURPLE":
                 name = "PURPLE";
                 color = "DARK_PURPLE";
                 break;
-            case "AQUA":
+            case "§bAQUA":
                 name = "AQUA";
                 color = "AQUA";
                 break;
-            case "YELLOW":
+            case "§eYELLOW":
                 name = "YELLOW";
                 color = "YELLOW";
                 break;
-            case "PINK":
+            case "§dPINK":
                 name = "PINK";
                 color = "LIGHT_PURPLE";
                 break;
