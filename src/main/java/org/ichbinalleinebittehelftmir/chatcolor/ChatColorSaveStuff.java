@@ -27,7 +27,7 @@ public class ChatColorSaveStuff {
             color = ChatColor.valueOf(colorName);
         }catch (Exception e){
             System.out.println(e);
-            color = ChatColor.WHITE;
+            color = ChatColor.GRAY;
         }
         return color;
     }

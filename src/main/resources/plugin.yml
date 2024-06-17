@@ -1,5 +1,5 @@
 name: ChatColor
-version: '1.0.1'
+version: '1.1.0'
 main: org.ichbinalleinebittehelftmir.chatcolor.ChatColorMain
 api-version: '1.20'
 author: GamingToasti
