@@ -99,10 +99,14 @@ public class chatcolorGui implements Listener {
         ChatColor color1 = this.saveStuff.getColor(p);
         if (color1 == ChatColor.valueOf(color)) {
             this.saveStuff.setColor(p, "GRAY");
+            color = "GRAY";
+            name = "GRAY";
+        } else {
+            this.saveStuff.setColor(p, color);
         }
 
         // Using slots click is a best option for your inventory click's
-        p.sendMessage(ChatColor.GRAY + "ChatColor: You changed your Chatcolor to " + ChatColor.valueOf(name) + name + "!");
+        p.sendMessage(ChatColor.GRAY + "ChatColor: You changed your Chatcolor to " + ChatColor.valueOf(color) + name + "!");
         p.closeInventory();
     }
 
