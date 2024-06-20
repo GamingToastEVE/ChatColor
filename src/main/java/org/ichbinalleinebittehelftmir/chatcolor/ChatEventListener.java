@@ -24,60 +24,63 @@ public class ChatEventListener implements Listener {
         ChatColor color = this.saveStuff.getColor(player);
         event.setMessage(color + msg);
         if (getPlayerGroup(event.getPlayer(), possibleGroups()) == null){
-            event.setFormat(ChatColor.GRAY + "Player || " + player.getName() + ": " + color + msg);
+            event.setFormat(ChatColor.GREEN + "Player || " + player.getName() + ": " + ChatColor.GRAY + msg);
         }else{
             switch (getPlayerGroup(event.getPlayer(), possibleGroups())) {
-                case "Admin":
-                    event.setFormat(ChatColor.RED + "Admin || " + player.getName() + ": " + color + msg);
+                case "admin":
+                    event.setFormat(ChatColor.DARK_RED + "Admin || " + player.getName() + ": " + color + msg);
                     break;
-                case "SrModerator":
-                    event.setFormat(ChatColor.RED + "SrMod || " + player.getName() + ": " + color + msg);
+                case "srmoderator":
+                    event.setFormat(ChatColor.DARK_PURPLE + "SrModerator || " + player.getName() + ": " + color + msg);
                     break;
-                case "SrContent":
-                    event.setFormat(ChatColor.RED + "SrContent || " + player.getName() + ": " + color + msg);
+                case "srcontent":
+                    event.setFormat(ChatColor.GOLD + "SrContent || " + player.getName() + ": " + color + msg);
                     break;
-                case "SrDeveloper":
-                    event.setFormat(ChatColor.RED + "SrDev || " + player.getName() + ": " + color + msg);
+                case "srdeveloper":
+                    event.setFormat(ChatColor.AQUA + "SrDeveloper || " + player.getName() + ": " + color + msg);
                     break;
-                case "SrBuilder":
-                    event.setFormat(ChatColor.RED + "SrBuilder || " + player.getName() + ": " + color + msg);
+                case "srbuilder":
+                    event.setFormat(ChatColor.DARK_GREEN + "SrBuilder || " + player.getName() + ": " + color + msg);
                     break;
-                case "Moderator":
-                    event.setFormat(ChatColor.RED + "Moderator || " + player.getName() + ": " + color + msg);
+                case "moderator":
+                    event.setFormat(ChatColor.DARK_PURPLE + "Moderator || " + player.getName() + ": " + color + msg);
                     break;
-                case "Developer":
-                    event.setFormat(ChatColor.RED + "Developer || " + player.getName() + ": " + color + msg);
+                case "developer":
+                    event.setFormat(ChatColor.AQUA + "Developer || " + player.getName() + ": " + color + msg);
                     break;
-                case "Supporter":
-                    event.setFormat(ChatColor.RED + "Supporter || " + player.getName() + ": " + color + msg);
+                case "supporter":
+                    event.setFormat(ChatColor.DARK_BLUE + "Supporter || " + player.getName() + ": " + color + msg);
                     break;
-                case "Content":
-                    event.setFormat(ChatColor.RED + "Content || " + player.getName() + ": " + color + msg);
+                case "content":
+                    event.setFormat(ChatColor.GOLD + "Content || " + player.getName() + ": " + color + msg);
                     break;
-                case "Builder":
-                    event.setFormat(ChatColor.RED + "Builder || " + player.getName() + ": " + color + msg);
+                case "builder":
+                    event.setFormat(ChatColor.DARK_GREEN + "Builder || " + player.getName() + ": " + color + msg);
                     break;
-                case "Deluxe":
-                    event.setFormat(ChatColor.RED + "Deluxe || " + player.getName() + ": " + color + msg);
+                case "deluxe":
+                    event.setFormat(ChatColor.YELLOW + "Deluxe || " + player.getName() + ": " + color + msg);
                     break;
-                case "Supreme":
-                    event.setFormat(ChatColor.RED + "Supreme || " + player.getName() + ": " + color + msg);
+                case "supreme":
+                    event.setFormat(ChatColor.AQUA + "Supreme || " + player.getName() + ": " + color + msg);
                     break;
-                case "King":
-                    event.setFormat(ChatColor.RED + "King || " + player.getName() + ": " + color + msg);
+                case "king":
+                    event.setFormat(ChatColor.GOLD + "King || " + player.getName() + ": " + color + msg);
                     break;
-                case "Ultra":
+                case "hero":
+                    event.setFormat(ChatColor.GRAY + "Hero || " + player.getName() + ": " + color + msg);
+                    break;
+                case "ultra":
                     event.setFormat(ChatColor.RED + "Ultra || " + player.getName() + ": " + color + msg);
                     break;
-                case "Legend":
+                case "legend":
                     event.setFormat(ChatColor.AQUA + "Legend || " + player.getName() + ": " + color + msg);
                     break;
-                case "Premium":
-                    event.setFormat(ChatColor.GOLD + "Premium || " + player.getName() + ": " + color + msg);
+                case "premium":
+                    event.setFormat(ChatColor.LIGHT_PURPLE + "Premium || " + player.getName() + ": " + color + msg);
                     break;
                 default:
                     System.out.println("default");
-                    event.setFormat(ChatColor.GRAY + "Player || " + player.getName() + ": " + color + msg);
+                    event.setFormat(ChatColor.GREEN + "Player || " + player.getName() + ": " + color + msg);
                     break;
             }
         }
@@ -94,23 +97,23 @@ public class ChatEventListener implements Listener {
 
     public ArrayList<String> possibleGroups() {
         ArrayList<String> possibleGroups = new ArrayList<String>();
-        possibleGroups.add("Admin");
-        possibleGroups.add("SrModerator");
-        possibleGroups.add("SrContent");
-        possibleGroups.add("SrDeveloper");
-        possibleGroups.add("SrBuilder");
-        possibleGroups.add("Moderator");
-        possibleGroups.add("Developer");
-        possibleGroups.add("Supporter");
-        possibleGroups.add("Content");
-        possibleGroups.add("Builder");
-        possibleGroups.add("Deluxe");
-        possibleGroups.add("Supreme");
-        possibleGroups.add("King");
-        possibleGroups.add("Ultra");
-        possibleGroups.add("Legend");
-        possibleGroups.add("Premium");
-        possibleGroups.add("Player");
+        possibleGroups.add("admin");
+        possibleGroups.add("srmoderator");
+        possibleGroups.add("srcontent");
+        possibleGroups.add("srdeveloper");
+        possibleGroups.add("srbuilder");
+        possibleGroups.add("moderator");
+        possibleGroups.add("developer");
+        possibleGroups.add("supporter");
+        possibleGroups.add("content");
+        possibleGroups.add("builder");
+        possibleGroups.add("deluxe");
+        possibleGroups.add("supreme");
+        possibleGroups.add("king");
+        possibleGroups.add("ultra");
+        possibleGroups.add("legend");
+        possibleGroups.add("premium");
+        possibleGroups.add("player");
         return possibleGroups;
     }
 }

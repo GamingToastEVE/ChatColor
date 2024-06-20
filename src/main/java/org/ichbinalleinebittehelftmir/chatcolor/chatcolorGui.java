@@ -55,7 +55,12 @@ public class chatcolorGui implements Listener {
 
     @EventHandler
     public void onInventoryClick(InventoryClickEvent e) {
-        if (!e.getClickedInventory().equals(inv)) return;
+        try {
+            if (!e.getClickedInventory().equals(inv)) return;
+        }catch (Exception ex) {
+            System.out.println(ex);
+        }
+
 
         e.setCancelled(true);
 

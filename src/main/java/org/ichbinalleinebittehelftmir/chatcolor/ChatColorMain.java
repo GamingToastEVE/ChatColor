@@ -12,7 +12,7 @@ public final class ChatColorMain extends JavaPlugin {
         chatcolorGui chatcolorGui = new chatcolorGui(saveStuff);
         this.saveDefaultConfig();
         this.getCommand("chatcolor").setExecutor(new commandColor(this, saveStuff, chatcolorGui));
-        getLogger().info("onEnable is called!");
+        getLogger().info("Toastis geiles Chatcolor Plugin wurde aktiviert! UWU :3");
         getServer().getPluginManager().registerEvents(new joinEventListener(saveStuff), this);
         getServer().getPluginManager().registerEvents(new ChatEventListener(saveStuff), this);
         getServer().getPluginManager().registerEvents(chatcolorGui, this);
